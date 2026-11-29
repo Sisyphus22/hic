@@ -20,7 +20,7 @@
   "build": {
     "appId": "app.hic.bayeux",
     "productName": "HIC",
-    "copyright": "Copyright Â© 2026 Valeria. All rights reserved.",
+    "copyright": "Copyright © 2026 Valeria. All rights reserved.",
     "artifactName": "HIC-${version}-${os}-${arch}.${ext}",
     "files": [
       "main.js",
@@ -86,4 +86,10 @@
   "allowScripts": {
     "electron-winstaller@5.4.0": true
   }
-}
+}      "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
+    }
+  },      "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
+    },
+    "publish": null
+  },
+
