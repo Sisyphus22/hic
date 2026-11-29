@@ -1,7 +1,7 @@
 {
   "name": "hic-bayeux",
   "productName": "HIC",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "The Bayeux Tapestry: read the story of 1066, blow it apart and stitch it back, or remix it with captions in 1066 Latin.",
   "author": {
     "name": "Valeria",
@@ -74,7 +74,8 @@
       "icon": "build/icon.png",
       "synopsis": "The Bayeux Tapestry, remixed",
       "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
-    }
+    },
+    "publish": null
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.13.0"
@@ -86,10 +87,4 @@
   "allowScripts": {
     "electron-winstaller@5.4.0": true
   }
-}      "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
-    }
-  },      "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
-    },
-    "publish": null
-  },
-
+}
