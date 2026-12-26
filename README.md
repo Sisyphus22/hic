@@ -12,7 +12,7 @@ The whole Bayeux Tapestry, all 70 metres of it, as an app.
 - **Open the website:** https://sisyphus22.github.io/hic/
 - **Download for Windows, Mac or Linux:** https://github.com/Sisyphus22/hic/releases/latest
 
-© 2026 Valeria · All rights reserved · Made with Claude. See [LICENSE](LICENSE).
+© 2026 Valerija · All rights reserved · Made with Claude. See [LICENSE](LICENSE).
 
 Tapestry photographs: 2017 high-resolution photography by the Université de Caen Normandie
 with the Bayeux Museum, via Wikimedia Commons (public domain as faithful reproductions).

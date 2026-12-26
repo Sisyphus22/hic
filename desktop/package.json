@@ -4,7 +4,7 @@
   "version": "0.1.3",
   "description": "The Bayeux Tapestry: read the story of 1066, blow it apart and stitch it back, or remix it with captions in 1066 Latin.",
   "author": {
-    "name": "Valeria",
+    "name": "Valerija",
     "email": "29075642+Sisyphus22@users.noreply.github.com"
   },
   "homepage": "https://sisyphus22.github.io/hic/",
@@ -20,7 +20,7 @@
   "build": {
     "appId": "app.hic.bayeux",
     "productName": "HIC",
-    "copyright": "Copyright © 2026 Valeria. All rights reserved.",
+    "copyright": "Copyright © 2026 Valerija. All rights reserved.",
     "artifactName": "HIC-${version}-${os}-${arch}.${ext}",
     "files": [
       "main.js",
@@ -73,7 +73,7 @@
       "category": "Education",
       "icon": "build/icon.png",
       "synopsis": "The Bayeux Tapestry, remixed",
-      "maintainer": "Valeria <29075642+Sisyphus22@users.noreply.github.com>"
+      "maintainer": "Valerija <29075642+Sisyphus22@users.noreply.github.com>"
     },
     "publish": null
   },
